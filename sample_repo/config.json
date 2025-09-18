@@ -1,0 +1,49 @@
+{
+  "name": "function-extractor-sample",
+  "version": "1.0.0",
+  "description": "Sample repository for testing Function Extractor",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py",
+    "test": "python -m pytest",
+    "build": "python setup.py build",
+    "install": "python setup.py install"
+  },
+  "dependencies": {
+    "python": ">=3.8",
+    "node": ">=14.0.0",
+    "go": ">=1.16"
+  },
+  "devDependencies": {
+    "pytest": "^6.0.0",
+    "black": "^22.0.0",
+    "flake8": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/function-extractor-sample.git"
+  },
+  "keywords": [
+    "function-extraction",
+    "code-analysis",
+    "testing",
+    "sample"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "config": {
+    "port": 3000,
+    "debug": true,
+    "logLevel": "info"
+  },
+  "features": {
+    "multiLanguage": true,
+    "parallelProcessing": true,
+    "highPerformance": true,
+    "scalable": true
+  }
+}
